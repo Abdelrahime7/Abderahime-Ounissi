@@ -60,7 +60,8 @@ An integrated e-commerce and services platform built with **ASP.NET Core Web API
 * MediatR
 * AutoMapper
 * Stripe Integration
-* PostgreSQL / SQL Server
+* SQL Server
+* Efcore
 * Clean Architecture
 
 #### ✨ Highlights
