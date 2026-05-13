@@ -50,7 +50,7 @@ I enjoy solving complex problems, designing maintainable systems, and continuous
 
 ## 🌟 Featured Projects
 
- 🛒 [Integrated E-Commerce & Services Platform](https://github.com/Abdelrahime7/E-commerce)
+### 🛒 [Integrated E-Commerce & Services Platform](https://github.com/Abdelrahime7/E-commerce)
 
 An integrated e-commerce and services platform built with **ASP.NET Core Web API** using **Service-Driven Design** and **Clean Architecture** principles.
 
@@ -72,7 +72,7 @@ An integrated e-commerce and services platform built with **ASP.NET Core Web API
 
 ---
 
-[🚚 Affiliate Marketing & Delivery Management System](https://github.com/Abdelrahime7/AM-System)
+###[🚚 Affiliate Marketing & Delivery Management System](https://github.com/Abdelrahime7/AM-System)
 
 A multilingual mobile and backend platform developed for a local manufacturing company to automate affiliate marketing and delivery workflows.
 
@@ -93,7 +93,7 @@ A multilingual mobile and backend platform developed for a local manufacturing c
 
 ---
 
-[🏦 Bank Management System (C++ OOP Project)](https://github.com/Abdelrahime7/Bank-Managment-)
+###[🏦 Bank Management System (C++ OOP Project)](https://github.com/Abdelrahime7/Bank-Managment-)
 
 A modular object-oriented banking simulation system developed in **C++**.
 
