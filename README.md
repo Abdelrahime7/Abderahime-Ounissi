@@ -72,7 +72,7 @@ An integrated e-commerce and services platform built with **ASP.NET Core Web API
 
 ---
 
-###[🚚 Affiliate Marketing & Delivery Management System (https://github.com/Abdelrahime7/AM-System)]
+### 🚚 [ Affiliate Marketing & Delivery Management System (https://github.com/Abdelrahime7/AM-System)]
 
 A multilingual mobile and backend platform developed for a local manufacturing company to automate affiliate marketing and delivery workflows.
 
@@ -93,7 +93,7 @@ A multilingual mobile and backend platform developed for a local manufacturing c
 
 ---
 
-###[🏦 Bank Management System(C++ OOP Project)(https://github.com/Abdelrahime7/Bank-Managment-)]
+### 🏦[ Bank Management System(C++ OOP Project)(https://github.com/Abdelrahime7/Bank-Managment-)]
 
 A modular object-oriented banking simulation system developed in **C++**.
 
@@ -113,7 +113,7 @@ A modular object-oriented banking simulation system developed in **C++**.
 
 ---
 
-### [💰 Finance App UI (Flutter)](https://github.com/Abdelrahime7/Finance_Ui)
+### 💰[ Finance App UI (Flutter)](https://github.com/Abdelrahime7/Finance_Ui)
 
 A modern finance application UI recreated from a Figma design with responsive and scalable Flutter architecture.
 
