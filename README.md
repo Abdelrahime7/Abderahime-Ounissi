@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Abderrahim Ounissi
+ # 👋 Hi there, I'm Abderrahim Ounissi
 
 ## 🚀 Backend Engineer | Software Developer | Mobile Developer
 
@@ -152,7 +152,8 @@ A modern finance application UI recreated from a Figma design with responsive an
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/abderrahim-ounissi-70b1a6334/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/abderrahim-ounissi-70b1a6334/) 
+
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:abdououni67@gmail.com)
 
 ---
